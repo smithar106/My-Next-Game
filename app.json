@@ -1,0 +1,24 @@
+{
+  "expo": {
+    "name": "My Next Game",
+    "slug": "my-next-game",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#080B14"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.smithar106.mynextgame",
+      "buildNumber": "1"
+    },
+    "plugins": [
+      "expo-apple-authentication",
+      ["expo-notifications", { "sounds": [] }]
+    ]
+  }
+}
